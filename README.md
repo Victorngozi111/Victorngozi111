@@ -6,6 +6,14 @@ You can see more of my work on [my portfolio](https://vventurestechsoloutions.de
 
 ### Projects
 
+**[WatchLink](https://github.com/Victorngozi111/watchlink)**
+
+I wanted an easier way to move files between my phone and laptop. WatchLink connects Android and Windows over the same Wi-Fi network. You can also set up your own voice commands. [Suggest a feature](https://github.com/Victorngozi111/watchlink/issues) or try the source on your own devices.
+
+**[Campus Market](https://github.com/Victorngozi111/campus-market)**
+
+I built this marketplace for a university assignment. In the [demo](https://campus-market-mint.vercel.app/), you can search for headphones, set a budget in naira and save a listing. The products are fictional and messages stay in your browser.
+
 **[Campus Timetable](https://github.com/Victorngozi111/group37-full-timetable)**
 
 My group built this for a course at school. If one class ends at noon, another can use the same hall at noon. Start it a minute earlier and you have a clash. You can [try it yourself](https://group37-full-timetable.lovable.app/) or see how we [check for overlaps](https://github.com/Victorngozi111/group37-full-timetable/blob/main/src/lib/timetable.ts) and [test the rules](https://github.com/Victorngozi111/group37-full-timetable/blob/main/src/test/timetable.test.ts).
