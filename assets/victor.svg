@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="224" viewBox="0 0 1080 224" role="img" aria-labelledby="name role">
+  <title id="name">Victor</title>
+  <desc id="role">Full-stack developer at VVentures Tech Solutions</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.35">
+      <stop stop-color="#071630"/><stop offset=".55" stop-color="#0a2350"/><stop offset="1" stop-color="#0f3bb1"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#2376f6"/><stop offset=".6" stop-color="#60bcff"/><stop offset="1" stop-color="#c2f7ff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="224" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="224" fill="url(#bg)"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="2">
+    <path d="M450 258 C650 236 655 -5 798 88 S1010 12 1170 -90" opacity="0.34"/>
+    <path d="M455 258 C655 229 660 -2 803 92 S1015 15 1170 -80" opacity="0.37"/>
+    <path d="M460 258 C660 222 665 1 808 96 S1020 18 1170 -70" opacity="0.39"/>
+    <path d="M465 258 C665 215 670 4 813 100 S1025 21 1170 -60" opacity="0.42"/>
+    <path d="M470 258 C670 208 675 7 818 104 S1030 24 1170 -50" opacity="0.44"/>
+    <path d="M475 258 C675 201 680 10 823 108 S1035 27 1170 -40" opacity="0.47"/>
+    <path d="M480 258 C680 194 685 13 828 112 S1040 30 1170 -30" opacity="0.49"/>
+    <path d="M485 258 C685 187 690 16 833 116 S1045 33 1170 -20" opacity="0.52"/>
+    <path d="M490 258 C690 180 695 19 838 120 S1050 36 1170 -10" opacity="0.54"/>
+    <path d="M495 258 C695 173 700 22 843 124 S1055 39 1170 0" opacity="0.57"/>
+    <path d="M500 258 C700 166 705 25 848 128 S1060 42 1170 10" opacity="0.59"/>
+    <path d="M505 258 C705 159 710 28 853 132 S1065 45 1170 20" opacity="0.61"/>
+    <path d="M510 258 C710 152 715 31 858 136 S1070 48 1170 30" opacity="0.64"/>
+    <path d="M515 258 C715 145 720 34 863 140 S1075 51 1170 40" opacity="0.67"/>
+    <path d="M520 258 C720 138 725 37 868 144 S1080 54 1170 50" opacity="0.69"/>
+    <path d="M525 258 C725 131 730 40 873 148 S1085 57 1170 60" opacity="0.72"/>
+    <path d="M530 258 C730 124 735 43 878 152 S1090 60 1170 70" opacity="0.74"/>
+    <path d="M535 258 C735 117 740 46 883 156 S1095 63 1170 80" opacity="0.77"/>
+    <path d="M540 258 C740 110 745 49 888 160 S1100 66 1170 90" opacity="0.79"/>
+    <path d="M545 258 C745 103 750 52 893 164 S1105 69 1170 100" opacity="0.82"/>
+    <path d="M550 258 C750 96 755 55 898 168 S1110 72 1170 110" opacity="0.84"/>
+    <path d="M555 258 C755 89 760 58 903 172 S1115 75 1170 120" opacity="0.86"/>
+    <path d="M560 258 C760 82 765 61 908 176 S1120 78 1170 130" opacity="0.89"/>
+    <path d="M565 258 C765 75 770 64 913 180 S1125 81 1170 140" opacity="0.92"/>
+    <path d="M570 258 C770 68 775 67 918 184 S1130 84 1170 150" opacity="0.94"/>
+    </g>
+    <g transform="translate(48 30) scale(.31)" fill="#72bcff">
+      <polygon points="0,14 25,14 38,57 51,14 76,14 47,97 29,97"/>
+      <polygon points="80,14 106,14 93,45 103,45 68,97 79,55 69,55"/>
+    </g>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="94" y="55" font-weight="600" font-size="21" fill="#bee1ff">VVentures Tech Solutions</text>
+      <text x="44" y="137" font-weight="700" font-size="78" letter-spacing="-2" fill="#fff">Victor<tspan fill="#68b6ff">.</tspan></text>
+      <text x="48" y="185" font-size="32" fill="#e0edff">Full-stack developer</text>
+    </g>
+  </g>
+</svg>
