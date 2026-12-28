@@ -12,7 +12,7 @@ I wanted an easier way to move files between my phone and laptop. WatchLink conn
 
 **[Campus Market](https://github.com/Victorngozi111/campus-market)**
 
-I built this marketplace for a university assignment. In the [demo](https://campus-market-mint.vercel.app/), you can search for headphones, set a budget in naira and save a listing. The products are fictional and messages stay in your browser.
+I designed two versions of a student marketplace for a university assignment. Try [Mint](https://campus-market-mint.vercel.app/) or [Classic](https://campus-market-vs16.vercel.app/) and post an item to see how it works. Listings stay in your browser. You can [download either template](https://github.com/Victorngozi111/campus-market#campus-market) and make it your own.
 
 **[Campus Timetable](https://github.com/Victorngozi111/group37-full-timetable)**
 
