@@ -1,4 +1,4 @@
-![Victor at VVentures Tech Solutions](./assets/victor.svg)
+![Victor at VVentures Tech Solutions](./assets/victor-header.svg)
 
 I’m Victor, a developer based in Nigeria. You can see more of my work on [my portfolio](https://vventurestechsoloutions.dev/) or [get in touch](https://vventurestechsoloutions.dev/#contact).
 
