@@ -1,6 +1,8 @@
-![Victor at VVentures Tech Solutions](./assets/victor-header.svg)
+![Victor at VVentures Tech Solutions. Web, mobile and AI automation](./assets/victor-skills.svg)
 
-I’m Victor, a developer based in Nigeria. You can see more of my work on [my portfolio](https://vventurestechsoloutions.dev/) or [get in touch](https://vventurestechsoloutions.dev/#contact).
+I’m Victor, founder of VVentures in Nigeria. I design and build websites and mobile apps. I also connect AI tools to the apps people already use to automate repetitive work.
+
+You can see more of my work on [my portfolio](https://vventurestechsoloutions.dev/) or [get in touch](https://vventurestechsoloutions.dev/#contact).
 
 ### Projects
 
@@ -15,3 +17,18 @@ I built a collection of small tools for working with text, files and code in the
 **[Third Eye](https://github.com/Victorngozi111/third-eye-app)**
 
 I experimented with voice commands and built a feature that reads PDFs aloud. The reader remembers the text on each page so it can skip that work when you go back.
+
+### Technical skills
+
+| Area | What I work with |
+| --- | --- |
+| Full-stack web development | Frontend and backend development with React and Next.js |
+| Mobile app development | Flutter |
+| Design | UI/UX design for web and mobile apps |
+| AI and automation | AI integration and workflow automation |
+| APIs | API development and integration |
+| Databases | Database management with Supabase and PostgreSQL |
+| Deployment | Web deployment, hosting and version control with Git |
+| Languages | Python, JavaScript, TypeScript and C++ |
+
+I’m currently learning cybersecurity.
